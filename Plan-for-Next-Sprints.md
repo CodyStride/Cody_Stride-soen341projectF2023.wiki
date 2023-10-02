@@ -1,4 +1,4 @@
-**# Plan for Future Sprints**
+# *Plan for Future Sprints*
 
 ### Sprint 2
 
