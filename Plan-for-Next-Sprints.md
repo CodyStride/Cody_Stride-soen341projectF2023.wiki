@@ -21,3 +21,23 @@
 | #15     | Create brokers list page | -Display broker accounts to the system admin | 4  | HIGH        | MED         | Adrian, Adam | Oct 27th |
 | #16     | Create search feature for finding brokers | -Display brokers based on search <br> -Add autocompletion feature when searching | 2  | LOW        | LOW         | Mickel, Adrian, Adam | Oct 27th |
 | #17     | Implement adding/removing brokers accounts | -Remove or add account from the database <br> -Remove account from broker page | 6  | HIGH        | MED         | Everyone | Oct 27th |
+| #18      | User Story - CRUD Operations on Brokers |  |   | HIGH        | HIGH         | Everyone | Oct 27th |
+| #19      | User Story - CRUD Operations on Brokers |  |   | HIGH        | HIGH         | Everyone | Oct 27th |
+| #20      |  User Story - Requests Visits | |   | MED      | MED         | Everyone | Oct 27th |
+
+### Sprint 3
+
+| Issue # | User Story/Task Title | Description/Associated Tasks    | Story Points | Priority      | Risk         | Team Members Responsible | Due Date |
+|---------|-----------------------|---------------------------------|--------------|-----------------|--------------|--------------------------|---------
+| #21     | Create broker search property page | -Design broker search page <br> -User should be able to view the page by logging in as a system admin  | 8  | HIGH        | MED         | Adrian, Mahmoud, Adam, Mustafa | Nov 10th |
+| #22     |  Implement an advanced search functionality | -Associate searched data with desired broker <br> -Give each broker priority based on how close to the search it is | 6  | MED        | MED         | Adrian, Mustafa, Adam | Nov 10th |
+| #23      | Create page displaying specific brokers' posted listings | -Design the broker page <br> -Properly display associated listings (same way they're displayed on the listings page) | 6  | HIGH        | MED         | Adrian, Adam, Mickel | Nov 10th |
+| #24      | Apply database components for brokers' listings | -Create the properties in the database <br> -Associate those properties to the brokers | 4  | MED     | LOW         | Mustafa, Mickel | Nov 10th |
+| #25      |  Create offer form page | -Design the offer form page <br> -Add different sections in the form submission such as user Name, Amount, etc. | 4  | HIGH        | MED         | Mahmoud, Mustafa, Adam | Nov 10th |
+| #26      | Implement offer submission functionality that creates an offer record in the database | -Send offers to the database | 4  | MED        | LOW         | Mickel, Adrian | Nov 10th |
+| #27     | Implement a notification confirmation that the offer was submitted | -Have a small window appear with a message to confirm the offer being submitted on it | 2  | LOW        | LOW         | Mickel, Adam | Nov 10th |
+| #28     | Implement a database that stores the offers on the properties | -Associate each listing with different offers associated with it | 4  | MED        | MED         | Mickel, Mustafa, Adrian | Nov 10th |
+| #29     |  Create offer viewing page | -Design the offer page <br> -Have the offers associated with each listing that the broker has posted <br> -Display from smallest to largest | 5  | MED        | MED         | Everyone | Nov 10th |
+| #30     |  Create accept and reject functionalities | -Have brokers be able to view his posted offers' bids <br> -Make the broker able to accept and reject the bids <br> -If the broker accepts, the listing is deleted | 5  | HIGH        | LOW         | Mickel, Adrian, Adam | Nov 10th |
+| #31     |  Implement a database that stores the offers on the properties | -When user completes offer form, add that offer into the database <br> -When broker rejects a bid, remove that offer from the database | 5  | HIGH        | MED         | Mustafa, Adam | Nov 10th |
+| #32     | Implement a notification confirmation from accepting/rejecting offer | -Have a small window appear so confirming user's decision | 1  | LOW        | LOW         | Mickel, Mahmoud | Nov 10th |
