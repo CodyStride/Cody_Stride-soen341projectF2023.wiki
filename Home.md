@@ -8,8 +8,8 @@ This guide will walk you through the steps to install and set up the project on 
 
 1. Before you begin, make you have the following installed:
 
-- Git: [Download and install Git](git-scm.com)
-- Node.js: [Download and install Node.js](nodejs.org)
+- Git: [Download and install Git](https://git-scm.com)
+- Node.js: [Download and install Node.js](https://nodejs.org)
 
 2. After installing Node.js, install the prefered package manager (yarn):
 
@@ -22,15 +22,6 @@ npm install -g yarn
 yarn --version
 ```
 
-### Installing Pocketbase
-
-Pocketbase is an open source backend that has an embedded database (SQLite),
-and it is one of the easiest backends to work with.
-
-1. [Download](pocketbase.io/docs) the correct release of Pocketbase that corresponds to your OS.
-2. Extract the zip file.
-3. Move the executable to the project folder.
-
 ## Clone the repository
 1. Open your terminal or command prompt.
 2. Navigate to the directory where you want to clone the project.
@@ -39,6 +30,15 @@ and it is one of the easiest backends to work with.
 ```
 gh repo clone AdamYoshi/Cody_Stride-soen341projectF2023
 ```
+
+## Installing Pocketbase
+
+Pocketbase is an open source backend that has an embedded database (SQLite),
+and it is one of the easiest backends to work with.
+
+1. [Download](https://pocketbase.io/docs) the correct release of Pocketbase that corresponds to your OS.
+2. Extract the zip file.
+3. Move the executable to the project folder.
 
 ## Install the dependencies
 
