@@ -52,7 +52,7 @@
 | #36     |  Create "My Listings" page | -Design "My Listings" Page <br> -User should be able to view the page by logging in as a broker  | 5  | HIGH        | MED         | Adrian, Mahmoud, Mustafa| Nov 25th |
 | #37     |   Display all the offers on "My Listings" page | -UI design <br> -Bring offers from database | 6  | HIGH        | MED         | Adrian, Mickel, Adam | Nov 25th |
 | #38      | Implement an accept and reject functionality | -Rejecting should delete the offer from the database <br> -Implement accepting offer in database, should remove other offers | 5  | HIGH        | MED         | Adrian, Adam, Mustafa | Nov 25th |
-| #39      | Apply database components for the offers on each property | -Create offers in the database <br> -Associate those offers with users requesting the offer <br> -As mentioned earlier, broker's decisions should remove offers from database | 5  | HIGH     | HIGH         | Mustafa, Mickel | Nov 25th |
+| #39      | Apply database components for the offers on each property | -Create offers in the database <br> -Associate those offers with users requesting the offer <br> -As mentioned earlier, broker's decisions should remove offers from database | 5  | HIGH     | HIGH         | Mustafa, Mickel, Adrian | Nov 25th |
 | #40      |  Create a calculate mortgage section | -Design the section | 1  | HIGH        | LOW         | Mahmoud | Nov 25th |
 | #41      | Create input fields for users to add required data | -Add proper input fields <br> -Define valid and invalid inputs | 1  | HIGH       | LOW         | Mickel, Mahmoud | Nov 25th |
 | #42     |  Implement the formula for the mortgage | -Make sure the right data is taken from the input fields | 2  | HIGH        | LOW         | Mickel, Adam | Nov 25th |
