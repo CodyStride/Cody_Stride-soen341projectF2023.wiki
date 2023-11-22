@@ -31,17 +31,6 @@ yarn --version
 gh repo clone AdamYoshi/Cody_Stride-soen341projectF2023
 ```
 
-## Installing Pocketbase
-
-Pocketbase is an open source backend that has an embedded database (SQLite),
-and it is one of the easiest backends to work with.
-
-1. [Download](https://pocketbase.io/docs) the correct release of Pocketbase that corresponds to your OS.
-2. Extract the zip file.
-3. Move the executable to the project folder.
-
-## Install the dependencies
-
 1. Go to the project directory:
 
 ```
@@ -56,20 +45,8 @@ yarn install
 
 # Developing features
 
-With the current installation, you are now ready to develop the features of the website.
+With the current installation, you are now ready to develop the features of the website by running the following command:
 
-1. To start the database:
-
-```
-./pocketbase serve
-```
-
-You can access the database's admin panel on your browser via the following link:
-```
-http://127.0.0.1:8090/_/
-``` 
-
-2. Begin developping
 
 ```
 yarn dev
