@@ -58,6 +58,6 @@
 | #41      | Create input fields for users to add required data | -Add proper input fields <br> -Define valid and invalid inputs | 1  | HIGH       | LOW         | Mickel, Mahmoud | Nov 25th |
 | #42     |  Implement the formula for the mortgage | -Make sure the right data is taken from the input fields | 2  | HIGH        | LOW         | Mickel, Adam | Nov 25th |
 | #43     | Display mortgage calculation result | -Ensure proper design <br> -Display proper result | 2  | HIGH        | LOW         | Mahmoud, Adam, MIckel | Nov 25th |
-| #44      | User Story - Broker Offers Page |  |   | HIGH        | HIGH         | Everyone | Nov 25th |
+| #44      | User Story - Broker Offers Page |  | 21 | HIGH        | HIGH         | Everyone | Nov 25th |
 | #45      | User Story - Mortgage Calculator |  |   | HIGH        | MED         | Mahmoud, Mickel, Adam | Nov 25th |
 
