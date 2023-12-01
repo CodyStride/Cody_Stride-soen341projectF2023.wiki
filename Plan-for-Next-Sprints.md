@@ -21,10 +21,10 @@
 | #15     | Create brokers list page | -Display broker accounts to the system admin | 4  | HIGH        | MED         | Adrian, Adam | Oct 27th |
 | #16     | Create search feature for finding brokers | -Display brokers based on search <br> -Add autocompletion feature when searching | 2  | LOW        | LOW         | Mickel, Adrian, Adam | Oct 27th |
 | #17     | Implement adding/removing brokers accounts | -Remove or add account from the database <br> -Remove account from broker page | 6  | HIGH        | MED         | Everyone | Oct 27th |
-| #18      | User Story - CRUD Operations on Properties  | 19  |   | HIGH        | HIGH         | Everyone | Oct 27th |
-| #19      | User Story - CRUD Operations on Brokers | 17 |   | HIGH        | HIGH         | Everyone | Oct 27th |
-| #20      |  User Story - Requests Visits | 8 |   | MED      | MED         | Everyone | Oct 27th |
-| #20      |  User Story - Search for Properties | 25 |   | MED      | MED         | Everyone | Oct 27th |
+| #18      | User Story - CRUD Operations on Properties  |  | 19 | HIGH        | HIGH         | Everyone | Oct 27th |
+| #19      | User Story - CRUD Operations on Brokers |  | 17 | HIGH        | HIGH         | Everyone | Oct 27th |
+| #20      |  User Story - Requests Visits |  | 8 | MED      | MED         | Everyone | Oct 27th |
+| #20      |  User Story - Search for Properties |  | 25 | MED      | MED         | Everyone | Oct 27th |
 
 ### Sprint 3
 
@@ -42,7 +42,7 @@
 | #30     |  Create accept and reject functionalities | -Have brokers be able to view his posted offers' bids <br> -Make the broker able to accept and reject the bids <br> -If the broker accepts, the listing is deleted | 5  | HIGH        | LOW         | Mickel, Adrian, Adam | Nov 10th |
 | #31     |  Implement a database that stores the offers on the properties | -When user completes offer form, add that offer into the database <br> -When broker rejects a bid, remove that offer from the database | 5  | HIGH        | MED         | Mustafa, Adam | Nov 10th |
 | #32     | Implement a notification confirmation from accepting/rejecting offer | -Have a small window appear so confirming user's decision | 1  | LOW        | LOW         | Mickel, Mahmoud | Nov 10th |
-| #33      | User Story - Brokers Search | 24 |   | HIGH        | HIGH         | Everyone | Nov 9th |
+| #33      | User Story - Brokers Search |  | 24 | HIGH        | HIGH         | Everyone | Nov 9th |
 | #34      | User Story - Brokers Offer Submitting |  |   | HIGH        | HIGH         | Everyone | Nov 9th |
 | #35      |  User Story - Brokers Properties Offers | |   | HIGH      | HIGH         | Everyone | Nov 9th |
 
