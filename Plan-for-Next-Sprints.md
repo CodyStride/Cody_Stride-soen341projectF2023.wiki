@@ -24,7 +24,7 @@
 | #18      | User Story - CRUD Operations on Brokers |  |   | HIGH        | HIGH         | Everyone | Oct 27th |
 | #19      | User Story - CRUD Operations on Brokers |  |   | HIGH        | HIGH         | Everyone | Oct 27th |
 | #20      |  User Story - Requests Visits | |   | MED      | MED         | Everyone | Oct 27th |
-| #20      |  User Story - Search for Properties | |   | MED      | MED         | Everyone | Oct 27th |
+| #20      |  User Story - Search for Properties | 25 |   | MED      | MED         | Everyone | Oct 27th |
 
 ### Sprint 3
 
