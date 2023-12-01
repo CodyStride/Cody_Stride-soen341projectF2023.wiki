@@ -22,7 +22,7 @@
 | #16     | Create search feature for finding brokers | -Display brokers based on search <br> -Add autocompletion feature when searching | 2  | LOW        | LOW         | Mickel, Adrian, Adam | Oct 27th |
 | #17     | Implement adding/removing brokers accounts | -Remove or add account from the database <br> -Remove account from broker page | 6  | HIGH        | MED         | Everyone | Oct 27th |
 | #18      | User Story - CRUD Operations on Properties  | 19  |   | HIGH        | HIGH         | Everyone | Oct 27th |
-| #19      | User Story - CRUD Operations on Brokers |  |   | HIGH        | HIGH         | Everyone | Oct 27th |
+| #19      | User Story - CRUD Operations on Brokers | 17 |   | HIGH        | HIGH         | Everyone | Oct 27th |
 | #20      |  User Story - Requests Visits | 8 |   | MED      | MED         | Everyone | Oct 27th |
 | #20      |  User Story - Search for Properties | 25 |   | MED      | MED         | Everyone | Oct 27th |
 
